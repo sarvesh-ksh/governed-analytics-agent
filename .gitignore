@@ -1,0 +1,17 @@
+# secrets
+.env
+*.tfvars
+!*.tfvars.example
+
+# terraform
+.terraform/
+*.tfstate*
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# data and misc
+data/
+.DS_Store
