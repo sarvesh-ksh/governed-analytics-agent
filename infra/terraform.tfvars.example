@@ -1,3 +1,5 @@
 aws_account_id    = "123456789012"
 aws_region        = "us-east-1"
 snowflake_account = "ORGNAME-ACCOUNTNAME"
+snowflake_iam_user_arn = "arn:aws:iam::000000000000:user/example"
+snowflake_external_id  = "EXAMPLE_EXTERNAL_ID"

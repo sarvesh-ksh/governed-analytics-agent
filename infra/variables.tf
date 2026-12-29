@@ -15,3 +15,11 @@ variable "project" {
   type    = string
   default = "gaa"
 }
+
+variable "snowflake_iam_user_arn" {
+  type = string
+}
+
+variable "snowflake_external_id" {
+  type = string
+}
